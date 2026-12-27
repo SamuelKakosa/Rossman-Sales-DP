@@ -1,0 +1,43 @@
+:root {
+    color-scheme: light;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #192d2c;
+    background: #f2f5f2;
+    font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.dashboard { max-width: 1420px; margin: 0 auto; padding: 32px 32px 40px; }
+.header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
+.project-name { margin: 0 0 5px; color: #17685a; font-weight: 650; font-size: 0.88rem; }
+h1 { margin: 0; font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; letter-spacing: -0.045em; line-height: 1.05; }
+.report-year { flex-shrink: 0; font-size: 0.9rem; font-weight: 650; color: #315a50; padding: 5px 0; }
+.control-bar { margin: 28px 0 20px; display: flex; align-items: flex-end; gap: 16px; }
+.selector-field { width: min(290px, 100%); }
+.selector-field label { display: block; margin-bottom: 6px; font-size: 0.82rem; font-weight: 650; }
+.store-selector { color: #192d2c; font-size: 0.9rem; }
+.metric-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.metric, .panel { background: #fff; border: 1px solid #dce5df; border-radius: 14px; }
+.metric { padding: 15px 17px 16px; min-width: 0; }
+.metric-label { color: #536663; font-size: 0.8rem; font-weight: 650; }
+.metric-value { margin-top: 4px; color: #192d2c; font-size: clamp(1.65rem, 3vw, 2.35rem); font-weight: 680; font-variant-numeric: tabular-nums; letter-spacing: -0.035em; }
+.metric-detail { margin-top: 5px; color: #536663; font-size: 0.76rem; line-height: 1.4; }
+.chart-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+.panel { min-width: 0; padding: 19px 14px 14px; }
+.panel-title { margin: 0 6px; }
+.panel-title h2 { margin: 0; font-size: 1.12rem; letter-spacing: -0.025em; }
+.panel-title p { margin: 4px 0 0; color: #536663; font-size: 0.82rem; }
+.chart { height: 370px; }
+.panel-note { margin: 1px 6px 0; color: #536663; font-size: 0.77rem; line-height: 1.45; }
+@media (max-width: 900px) {
+    .dashboard { padding: 24px 20px 30px; }
+    .chart-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+    .dashboard { padding: 20px 13px 24px; }
+    .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .metric { padding: 12px; }
+    .chart { height: 320px; }
+    .panel { padding-left: 6px; padding-right: 6px; }
+    .control-bar { gap: 9px; }
+}
