@@ -1,0 +1,63 @@
+.
+├── 00_practice.py
+├── README.md
+├── dashboards
+│   ├── DimDate.csv
+│   ├── DimStore.csv
+│   ├── FactSales.csv
+│   ├── dash
+│   │   ├── README.md
+│   │   ├── app.py
+│   │   ├── assets
+│   │   │   └── rossmann.css
+│   │   └── requirements.txt
+│   └── power bi
+│       ├── rossman.pbix
+│       ├── rossman_flat.pbix
+│       ├── rossman_report.pbix
+│       ├── rossman_report_2.pbix
+│       ├── rossman_snowflake.pbix
+│       └── rossman_star.pbix
+├── data
+│   ├── cleaned
+│   │   ├── sales_cleaned.csv
+│   │   └── stores_cleaned.csv
+│   ├── raw
+│   │   ├── Rossman Sales.xlsx
+│   │   ├── sample_submission.csv
+│   │   ├── store.csv
+│   │   ├── test.csv
+│   │   └── train.csv
+│   ├── rossmann.duckdb
+│   ├── rossmann_practice.duckdb
+│   └── samples
+│       ├── Rossman Sales Sample 2.xlsx
+│       ├── Rossman Sales Sample.xlsx
+│       └── rossmann_excel_sample.csv
+├── notebooks
+│   ├── 03_sql_analysis.ipynb
+│   ├── copy.ipynb
+│   ├── data_cleaning.ipynb
+│   ├── exploratory_analysis.ipynb
+│   ├── rossmann_plotly_figures.ipynb
+│   └── sql_analysis.ipynb
+├── outputs
+│   └── figures
+│       ├── daily_customers_by_store_type_2014.png
+│       ├── monthly_sales_and_sales_per_open_day_2014.png
+│       ├── rossmann_plotly_figures.html
+│       ├── rossmann_promo_sales_traffic.html
+│       ├── rossmann_promo_sales_traffic.png
+│       ├── rossmann_store_peer_trend.html
+│       ├── rossmann_store_peer_trend.png
+│       └── store_month_coverage_2014.png
+├── requirements.txt
+├── sql
+│   ├── 00_practice_create_store.sql
+│   ├── 01_create_schema.sql
+│   ├── 02_load_data.py
+│   ├── 03_create_views.sql
+│   └── 04_validation.sql
+└── structure.txt
+
+13 directories, 48 files

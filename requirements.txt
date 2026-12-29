@@ -1,0 +1,12 @@
+# Use Python 3.12 for the repository's notebooks, SQL loader and Dash app.
+numpy>=1.26,<3
+pandas>=2.2,<3
+matplotlib>=3.8,<4
+seaborn>=0.13.2,<0.14
+plotly>=6.1.1,<8
+duckdb==2.0.1
+dash>=3,<5
+jupyterlab>=4,<5
+
+# Plotly PNG exports also require Chrome or Chromium on the system.
+kaleido>=1,<2
